@@ -2,7 +2,7 @@
 
 The source of my portfolio: **[debbiechang1128-netizen.github.io](https://debbiechang1128-netizen.github.io/)**
 
-It covers my work in aerodynamics: supersonic wind tunnel testing, CFD, transonic wing design and flight-test analysis. Each project lists my own part, the results and the limits.
+It covers my work in aerodynamics: supersonic wind tunnel testing, CFD, transonic wing design and flight-test analysis. It explains my part in each project, with results and limits where I have them.
 
 ## How it is built
 
